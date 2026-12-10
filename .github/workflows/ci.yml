@@ -170,7 +170,7 @@ jobs:
       - name: 🚀 Publish Coverage Comment
         if: always() && github.event_name == 'pull_request'
         continue-on-error: true
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: 'Coverage'
           path: 'coverage/summary/SummaryGithub.md'
